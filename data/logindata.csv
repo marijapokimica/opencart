@@ -1,0 +1,3 @@
+testName,email,password,expected
+Valid login,marijapokimica@yahoo.com,Megadeth:1,success
+Invalid login,abc@xzy.com,pogresno,failure

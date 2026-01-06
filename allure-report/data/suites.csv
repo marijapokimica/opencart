@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4747","register to open cart app @master @sanity @regression","chromium","2026-01-05","passed","2026-01-05","","Registration.spec.ts","",""
+"","6792","register to open cart app","chromium","2026-01-05","passed","2026-01-05","","Registration.spec.ts","",""
+"","2658","Login test","chromium","2026-01-05","passed","2026-01-05","","Login.spec.ts","",""

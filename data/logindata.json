@@ -1,0 +1,14 @@
+[
+    {
+        "testName": "Valid login",
+        "email": "marijapokimica@yahoo.com",
+        "password": "Megadeth:1",
+        "expected": "success"
+    },
+    {
+        "testName": "invalid login",
+        "email": "abc@xyz.com",
+        "password": "xyz",
+        "expected": "failure"
+    }
+]
