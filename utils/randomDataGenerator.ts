@@ -37,4 +37,8 @@ export class RandomDataUtils {
     static getStreet(){
         return faker.location.street();
     }
+
+      static getCountry(){
+        return faker.location.country();
+    }
 }
