@@ -33,4 +33,8 @@ export class RandomDataUtils {
     static getRandomUUID(): string {
         return faker.string.uuid();
     }
+
+    static getStreet(){
+        return faker.location.street();
+    }
 }
